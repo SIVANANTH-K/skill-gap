@@ -1,0 +1,80 @@
+[
+    {
+        "role": "Data Scientist",
+        "company": "Google",
+        "location": "Remote",
+        "url": "https://careers.google.com"
+    },
+    {
+        "role": "Software Engineer",
+        "company": "Microsoft",
+        "location": "Redmond, WA",
+        "url": "https://careers.microsoft.com"
+    },
+    {
+        "role": "Data Scientist",
+        "company": "OpenAI",
+        "location": "San Francisco, CA",
+        "url": "https://openai.com/careers"
+    },
+    {
+        "role": "Frontend Developer",
+        "company": "Meta",
+        "location": "Remote",
+        "url": "https://metacareers.com"
+    },
+    {
+        "role": "Backend Developer",
+        "company": "Stripe",
+        "location": "Seattle, WA",
+        "url": "https://stripe.com/jobs"
+    },
+    {
+        "role": "Backend Developer",
+        "company": "Uber",
+        "location": "New York, NY",
+        "url": "https://uber.com/careers"
+    },
+    {
+        "role": "Cloud Architect",
+        "company": "Amazon Web Services",
+        "location": "Austin, TX",
+        "url": "https://amazon.jobs"
+    },
+    {
+        "role": "Marketing Specialist",
+        "company": "HubSpot",
+        "location": "Boston, MA",
+        "url": "https://hubspot.com/careers"
+    },
+    {
+        "role": "Marketing Specialist",
+        "company": "Nike",
+        "location": "Portland, OR",
+        "url": "https://jobs.nike.com"
+    },
+    {
+        "role": "Financial Analyst",
+        "company": "Goldman Sachs",
+        "location": "New York, NY",
+        "url": "https://goldmansachs.com/careers"
+    },
+    {
+        "role": "Human Resources (HR)",
+        "company": "LinkedIn",
+        "location": "Sunnyvale, CA",
+        "url": "https://careers.linkedin.com"
+    },
+    {
+        "role": "Sales Executive",
+        "company": "Salesforce",
+        "location": "Chicago, IL",
+        "url": "https://salesforce.com/company/careers"
+    },
+    {
+        "role": "Mechanical Engineer",
+        "company": "Tesla",
+        "location": "Fremont, CA",
+        "url": "https://tesla.com/careers"
+    }
+]

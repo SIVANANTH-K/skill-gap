@@ -1,0 +1,33 @@
+# Node.js
+node_modules/
+npm-debug.log
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Build / Output
+dist/
+build/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Large Files & Debug Outputs
+*.zip
+db_users_dump.json
+db_skills_dump.json
+query_db.js
+db_output.txt
+backend/db_script.js
+backend/db_data.json
+backend/query_db.js
+backend/db_output.txt
+\*_dump.json
